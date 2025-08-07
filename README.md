@@ -14,7 +14,7 @@ This project is an Excel-based analysis and visualization of **Air Quality Index
 
 ---
 
-## 📷 Dashboard Preview
+##  Dashboard Preview
 
 ![AQI Dashboard](aqi_analysis_dashboard.png)
 
